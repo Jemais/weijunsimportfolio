@@ -2,31 +2,24 @@ window.PORTFOLIO = {
 
   // ---------- SECTION 1: ABOUT ME ----------
   name: "Sim Wei Jun",
-  initial: "W",                       // letter in the little logo, top left
-  title: "Game Designer",             // shown on your profile card
+  initial: "W",                       
+  title: "Game Designer",             
   photo: "images/profilephoto.png",
-  photoPosition: "58% 35%",          // which part of the photo stays in view (left-right, top-bottom)
+  photoPosition: "58% 35%",          
   greeting: "Hi, I'm Wei Jun.",
   headline: "I turn dreams into reality with design",
   bio: "Trained at DigiPen Institute of Technology Singapore, I am a versatile game and UX designer who enjoys wearing multiple hats. While my core strengths lie in game design and project management, I am equally comfortable in various disciplines of art, programming, design and music. I thrive on bridging creativity and execution, turning ambitious ideas into achievable, polished experiences through thoughtful design and iteration.",
 
-  // Three (or more) quick facts under your bio
   stats: [
     { label: "Focus",     value: "Systems & Game Mechanics" },
     { label: "Based in",  value: "Singapore" },
     { label: "Currently", value: "Open to internships" },
   ],
 
-  // Small grey note under the hero. Set to "" once your real text is in.
   sampleNote: "",
 
 
   // ---------- SECTION 2: SOFTWARE ----------
-  // Grouped by skill. icon = the picture's path in the images folder.
-  // File names must match exactly (capitals and .png/.jpg/.webp included).
-  // If a picture is missing, the tile shows the abbr label in the colour.
-  // padding: true adds white space around a logo that touches its edges.
-  // url = the page the tile opens when clicked ("" for no link).
   tools: [
     { group: "Game development", items: [
       { name: "Unity",               abbr: "U",  color: "#15172d", icon: "images/unity.png",
@@ -70,9 +63,6 @@ window.PORTFOLIO = {
 
 
   // ---------- SECTION 2: LEADERSHIP & EXPERIENCE ----------
-  // tag = optional short highlight shown beside the title ("" to hide).
-  // icon can be: clipboard, gamepad, music, code, bug, camera, layout,
-  //              brush, flag, calendar, team, bolt, star
   experienceTitle: "Leadership & experience",
   experience: [
     { group: "Leading teams", items: [
@@ -105,17 +95,6 @@ window.PORTFOLIO = {
 
 
   // ---------- SECTION 3: GAMES & PROJECTS ----------
-  // The filter buttons. Each project's "type" must match one of these
-  // (except "All", which shows everything).
-  filters: ["All", "Video games", "Tabletop", "Game jams"],
-
-  // category = label on the picture. image = screenshot path, e.g.
-  // "images/HaltTheHorde.png" ("" shows the coloured placeholder).
-  // fit: "cover" fills the frame (may crop edges); "contain" shows the
-  // whole picture on the card colour (good for phone mock-ups).
-  // contributions = the "What I did" list (leave [] to hide it).
-  // links = buttons on the card. A link with url "" is hidden, so you
-  // can fill in the url later and it appears.
   games: [
     { title: "Halt the Horde", type: "Video games", category: "Mobile game", color: "#ff5d5d",
       role: "Project Manager & Lead Game Designer", team: "Team of 2",
@@ -219,7 +198,7 @@ window.PORTFOLIO = {
 
 
   // ---------- CONTACT ----------
-  contactTitle: "Let's make something fun",
+  contactTitle: "Let's make something fun!",
   contactText: "Open to internships, game jams and collaborations.",
   email: "simweijun00@gmail.com",
   links: [
