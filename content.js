@@ -94,7 +94,11 @@ window.PORTFOLIO = {
   ],
 
 
-  // ---------- SECTION 3: GAMES & PROJECTS ----------
+  // ---------- GAMES & PROJECTS ----------
+  // images = screenshots shown in the big viewer, in order. The first one is
+  // also the project's picture in the strip. Add as many as you like.
+  // fit: "cover" fills the frame (may crop edges); "contain" shows the whole
+  // picture on the project colour (good for phone mock-ups).
   games: [
     { title: "Halt the Horde", type: "Video games", category: "Mobile game", color: "#ff5d5d",
       role: "Project Manager & Lead Game Designer", team: "Team of 2",
@@ -108,7 +112,11 @@ window.PORTFOLIO = {
         "Developed gameplay supporting different player strategies.",
       ],
       detail: "",
-      image: "images/HaltTheHorde.png", fit: "contain",
+      images: [
+        "images/HaltTheHorde.png",
+        // add more screenshots here, e.g. "images/HaltTheHorde-2.png",
+      ],
+      fit: "contain",
       links: [
         { label: "Watch trailer", url: "https://www.youtube.com/shorts/1cNqKZaaIT8" },
         { label: "Project breakdown", url: "" },
@@ -126,7 +134,11 @@ window.PORTFOLIO = {
         "Developed visual effects, interactions, and audio assets.",
       ],
       detail: "",
-      image: "images/OrderNChaos.png", fit: "cover",
+      images: [
+        "images/OrderNChaos.png",
+        // add more screenshots here, e.g. "images/OrderNChaos-2.png",
+      ],
+      fit: "cover",
       links: [
         { label: "Play demo", url: "https://tanukifurhire.com/work/order-n-chaos/#play" },
         { label: "Project breakdown", url: "" },
@@ -143,7 +155,11 @@ window.PORTFOLIO = {
         "Wrote the project documentation.",
       ],
       detail: "",
-      image: "images/Possessor.png", fit: "cover",
+      images: [
+        "images/Possessor.png",
+        // add more screenshots here, e.g. "images/Possessor-2.png",
+      ],
+      fit: "cover",
       links: [
         { label: "Play demo", url: "" },
         { label: "Project breakdown", url: "" },
@@ -160,7 +176,11 @@ window.PORTFOLIO = {
         "Developed strategic choices around resource collection and deck building.",
       ],
       detail: "",
-      image: "images/PawsToPet.png", fit: "cover",
+      images: [
+        "images/PawsToPet.png",
+        // add more screenshots here, e.g. "images/PawsToPet-2.png",
+      ],
+      fit: "cover",
       links: [
         { label: "Project breakdown", url: "" },
       ]},
@@ -175,7 +195,11 @@ window.PORTFOLIO = {
         "Balanced the game.",
       ],
       detail: "Created for Brackeys Game Jam 2025.2, themed \u201cRisk it for the Biscuit.\u201d",
-      image: "images/Riskcuit.png", fit: "cover",
+      images: [
+        "images/Riskcuit.png",
+        // add more screenshots here, e.g. "images/Riskcuit-2.png",
+      ],
+      fit: "cover",
       links: [
         { label: "Play game", url: "https://saka0na.itch.io/riskcuit" },
         { label: "Project breakdown", url: "" },
@@ -189,7 +213,11 @@ window.PORTFOLIO = {
           "Solo developed with inspiration from games such as Zero Escape: Virtue's Last Reward's anagrams and Wordle's UI design",
       ],
       detail: "",
-      image: "images/The Ana Game.png", fit: "cover",
+      images: [
+        "images/The Ana Game.png",
+        // add more screenshots here, e.g. "images/The Ana Game-2.png",
+      ],
+      fit: "cover",
       links: [
         { label: "Download on itch.io", url: "https://lishie.itch.io/theanagame" },
         { label: "Project breakdown", url: "" },

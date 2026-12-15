@@ -101,38 +101,60 @@ a.slot{color:inherit;text-decoration:none}
 .quest p{margin:2px 0 0;color:var(--mute);font-size:15px}
 
 /* games */
-.games{background:var(--soft);border-top:1px solid var(--line)}
+.games{background:var(--soft);border-bottom:1px solid var(--line)}
 .ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chip{font:800 15px Nunito,sans-serif;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px;margin-top:30px}
-.gcard{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.gcard:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:8px 8px 0 var(--c)}
-.thumb{aspect-ratio:16/10;position:relative;background:var(--c);overflow:hidden}
-.thumb svg,.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.thumb img.contain{object-fit:contain;padding:14px 14px 10px}
-.thumb .kind{position:absolute;left:12px;top:12px;background:#fff;color:#15172d;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px}
-.gbody{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
-.gbody .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.gbody time{font-size:13px;font-weight:800;color:var(--mute);white-space:nowrap}
-.gbody p{margin:0;color:var(--mute);font-size:15px}
-.role{font-size:14px;font-weight:700}
+.show{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
+.stage{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:var(--c);box-shadow:8px 8px 0 color-mix(in srgb,var(--c) 40%,transparent);touch-action:pan-y;outline-offset:4px}
+.track{display:flex;height:100%;transition:transform .35s ease}
+.slide{flex:0 0 100%;height:100%;position:relative}
+.slide img,.slide svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
+.slide img.contain{object-fit:contain;padding:18px}
+.stage .kind{position:absolute;left:14px;top:14px;z-index:2;background:#fff;color:#15172d;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px}
+.stage .count{position:absolute;right:14px;top:14px;z-index:2;background:rgb(0 0 0/.6);color:#fff;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.arrow{position:absolute;top:50%;translate:0 -50%;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#15172d;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 10px rgb(0 0 0/.28)}
+.arrow:hover{background:var(--sun)}
+.arrow svg,.snav svg{width:20px;height:20px}
+.arrow.prev{left:12px}
+.arrow.next{right:12px}
+.shots{display:flex;gap:10px;margin-top:16px;overflow-x:auto;padding:4px 2px 6px}
+.shot{flex:none;width:88px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:3px solid transparent;padding:0;background:var(--c);cursor:pointer;opacity:.65;transition:opacity .15s}
+.shot:hover{opacity:1}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot[aria-current=true]{border-color:var(--ink);opacity:1}
+.info{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;gap:12px}
+.info h3{font-size:clamp(28px,3vw,36px)}
+.info .pitch{margin:0;color:var(--mute);font-size:16px}
+.role{font-size:15px;font-weight:700}
 .role em{font-style:normal;color:var(--mute);font-weight:600}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;font-weight:700;padding:3px 10px;border-radius:8px;background:color-mix(in srgb,var(--mint) 18%,transparent);color:light-dark(#0f6e5c,#7fe6d1)}
-.links{display:flex;gap:16px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:12px}
-.links a{font-weight:800;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;min-height:32px}
-.links a:hover{text-decoration:underline}
-.detail{font-size:14px!important;font-style:italic}
-.did{border-top:1px dashed var(--line);padding-top:10px}
-.did summary{cursor:pointer;font-weight:800;font-size:15px;min-height:32px;display:flex;align-items:center;gap:8px;list-style:none}
-.did summary::-webkit-details-marker{display:none}
-.did summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:color-mix(in srgb,var(--c) 18%,transparent);font-size:16px;line-height:1}
-.did[open] summary::before{content:"\2212"}
+.detail{margin:0;font-size:14px;font-style:italic;color:var(--mute)}
+.did{border-top:1px dashed var(--line);padding-top:12px}
+.did b{font-weight:800;font-size:15px}
 .did ul{margin:6px 0 0;padding-left:20px;color:var(--mute);font-size:15px}
 .did li{margin:3px 0}
+.links{display:flex;gap:10px;flex-wrap:wrap;padding-top:4px}
+.links a{font-weight:800;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.links a:hover{background:var(--c);color:#fff}
+.stripbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:36px}
+.stripbar p{margin:0;font-weight:800;font-size:15px;color:var(--mute)}
+.stripbar div{display:flex;gap:8px}
+.snav{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.snav:hover{border-color:var(--ink)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 4px 16px;margin-top:6px;scrollbar-width:thin}
+.tile{flex:0 0 clamp(160px,17vw,210px);scroll-snap-align:start;border:2px solid var(--line);border-radius:16px;background:var(--card);padding:0;overflow:hidden;cursor:pointer;text-align:left;color:var(--ink);font:inherit;transition:transform .15s,border-color .15s,box-shadow .15s}
+.tile:hover{transform:translateY(-3px)}
+.tthumb{aspect-ratio:16/10;background:var(--c);position:relative;overflow:hidden}
+.tthumb img,.tthumb svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tthumb img.contain{object-fit:contain;padding:6px}
+.tile b{display:block;padding:9px 12px 2px;font:600 17px/1.2 Fredoka,sans-serif}
+.tile small{display:block;padding:0 12px 11px;color:var(--mute);font-size:13px;font-weight:700}
+.tile[aria-current=true]{border-color:var(--c);box-shadow:5px 5px 0 var(--c)}
 .empty{display:none;padding:40px;text-align:center;color:var(--mute)}
+@media(max-width:860px){.show{grid-template-columns:minmax(0,1fr)}}
 
 /* contact */
 .contact{background:var(--coral);color:#fff}
@@ -157,8 +179,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a class="logo" href="#about"><i data-k="initial"></i><span data-k="name"></span></a>
     <ul>
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
       <li><a href="#games">Games</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li class="cta-nav"><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -190,7 +212,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </header>
 
-<!-- ============ SECTION 2: TOOLKIT + EXPERIENCE ============ -->
+<!-- ============ SECTION 2: GAMES & PROJECTS ============ -->
+<section class="band games" id="games">
+  <div class="wrap">
+    <div class="ghead">
+      <div>
+        <h2>Games &amp; projects</h2>
+        <p class="lede">Here are the most prominent projects I have worked on in the past.</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="show" id="show" aria-live="polite"></div>
+    <div class="stripbar">
+      <p>Browse projects</p>
+      <div>
+        <button class="snav" type="button" id="stripPrev" aria-label="Scroll projects left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="snav" type="button" id="stripNext" aria-label="Scroll projects right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+    <div class="strip" id="strip"></div>
+    <p class="empty" id="empty">Nothing in this category yet.</p>
+  </div>
+</section>
+
+<!-- ============ SECTION 3: SKILLS + EXPERIENCE ============ -->
 <section class="band" id="skills">
   <div class="wrap">
     <h2>Skills</h2>
@@ -205,21 +250,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div id="quests"></div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ============ SECTION 3: GAMES & PROJECTS ============ -->
-<section class="band games" id="games">
-  <div class="wrap">
-    <div class="ghead">
-      <div>
-        <h2>Games &amp; projects</h2>
-        <p class="lede">Here are the most prominent projects I have worked on in the past.</p>
-      </div>
-      <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
-    </div>
-    <div class="grid" id="grid"></div>
-    <p class="empty" id="empty">Nothing in this category yet.</p>
   </div>
 </section>
 
@@ -318,35 +348,97 @@ const thumbArt = (seed, c) => {
     <circle cx="18" cy="-5" r="4.5" fill="${c}"/><circle cx="27" cy="3" r="4.5" fill="${c}"/></g></svg>`;
 };
 
-// games + filters
-const GAMES = C.games || [], FILTERS = C.filters || ['All'];
-let filter = 'All';
+// games showcase: big screenshot viewer + project strip
+const GAMES = C.games || [], FILTERS = C.filters || [];
+let filter = 'All', cur = 0, shot = 0;
+const ARR = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const shotsOf = g => { const a = (g.images || []).filter(Boolean); return a.length ? a : (g.image ? [g.image] : []); };
+const img = (src, g, n) => `<img src="${esc(src)}" alt="${esc(g.title)} screenshot ${n}"${g.fit === 'contain' ? ' class="contain"' : ''} draggable="false">`;
+const inList = () => GAMES.map((g, i) => i).filter(i => filter === 'All' || GAMES[i].type === filter);
 const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} →</a>` : '';
-const draw = () => {
-  const list = GAMES.filter(g => filter === 'All' || g.type === filter);
-  $('#grid').innerHTML = list.map(g => {
-    const links = (g.links || []).map(l => link(l.url, l.label)).join('') + link(g.play, 'Play build') + link(g.breakdown, 'Breakdown');
-    const did = (g.contributions || []).filter(Boolean);
-    return `<article class="gcard" style="--c:${esc(g.color)}">
-    <div class="thumb">${g.image ? `<img src="${esc(g.image)}" alt="Screenshot of ${esc(g.title)}" loading="lazy"${g.fit === 'contain' ? ' class="contain"' : ''}>` : thumbArt(GAMES.indexOf(g) + 1, esc(g.color))}<span class="kind">${esc(g.category || g.type)}</span></div>
-    <div class="gbody">
-      <div class="row"><h3>${esc(g.title)}</h3>${g.year ? `<time>${esc(g.year)}</time>` : ''}</div>
-      <p>${esc(g.pitch)}</p>
-      ${g.detail ? `<p class="detail">${esc(g.detail)}</p>` : ''}
-      ${g.role || g.team ? `<div class="role">${esc(g.role)}${g.role && g.team ? ' <em>· ' + esc(g.team) + '</em>' : g.team ? '<em>' + esc(g.team) + '</em>' : ''}</div>` : ''}
-      <div class="tags">${(g.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
-      ${did.length ? `<details class="did"><summary>What I did</summary><ul>${did.map(d => `<li>${esc(d)}</li>`).join('')}</ul></details>` : ''}
-      ${links ? `<div class="links">${links}</div>` : ''}
-    </div></article>`;
-  }).join('');
-  $('#empty').style.display = list.length ? 'none' : 'block';
-  $('#chips').innerHTML = FILTERS.map((f, i) => `<button class="chip" type="button" id="filter-${i}" aria-pressed="${f === filter}">${esc(f)}</button>`).join('');
+
+const drawShow = () => {
+  const g = GAMES[cur];
+  if (!g) { $('#show').innerHTML = ''; return; }
+  const pics = shotsOf(g), n = pics.length;
+  const slides = n ? pics.map((p, k) => `<div class="slide">${img(p, g, k + 1)}</div>`).join('') : `<div class="slide">${thumbArt(cur + 1, esc(g.color))}</div>`;
+  const did = (g.contributions || []).filter(Boolean);
+  const links = (g.links || []).map(l => link(l.url, l.label)).join('');
+  $('#show').style.setProperty('--c', g.color);
+  $('#show').innerHTML = `<div class="viewer">
+    <div class="stage" id="stage" tabindex="0" aria-roledescription="carousel" aria-label="${esc(g.title)} screenshots">
+      <div class="track" id="track">${slides}</div>
+      <span class="kind">${esc(g.category || g.type)}</span>
+      ${n > 1 ? `<span class="count" id="count"></span>
+      <button class="arrow prev" type="button" data-go="-1" aria-label="Previous screenshot">${ARR('M15 5l-7 7 7 7')}</button>
+      <button class="arrow next" type="button" data-go="1" aria-label="Next screenshot">${ARR('M9 5l7 7-7 7')}</button>` : ''}
+    </div>
+    ${n > 1 ? `<div class="shots">${pics.map((p, k) => `<button class="shot" type="button" data-shot="${k}" aria-label="Show screenshot ${k + 1}"><img src="${esc(p)}" alt="" loading="lazy" draggable="false"></button>`).join('')}</div>` : ''}
+  </div>
+  <div class="info">
+    <h3>${esc(g.title)}</h3>
+    ${g.role || g.team ? `<div class="role">${esc(g.role)}${g.role && g.team ? ' <em>· ' + esc(g.team) + '</em>' : g.team ? '<em>' + esc(g.team) + '</em>' : ''}</div>` : ''}
+    <p class="pitch">${esc(g.pitch)}</p>
+    ${g.detail ? `<p class="detail">${esc(g.detail)}</p>` : ''}
+    <div class="tags">${(g.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
+    ${did.length ? `<div class="did"><b>What I did</b><ul>${did.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : ''}
+    ${links ? `<div class="links">${links}</div>` : ''}
+  </div>`;
+  setShot(0);
 };
-$('#chips').addEventListener('click', e => {
-  const b = e.target.closest('.chip');
-  if (b) { filter = FILTERS[+b.id.split('-')[1]]; draw(); }
+const setShot = k => {
+  const n = Math.max(shotsOf(GAMES[cur]).length, 1);
+  shot = (k + n) % n;
+  const t = $('#track'); if (t) t.style.transform = `translateX(${-100 * shot}%)`;
+  const c = $('#count'); if (c) c.textContent = `${shot + 1} / ${n}`;
+  document.querySelectorAll('#show .shot').forEach((b, i) => b.setAttribute('aria-current', i === shot));
+};
+const drawStrip = () => {
+  const ids = inList();
+  $('#strip').innerHTML = ids.map(i => {
+    const g = GAMES[i], p = shotsOf(g)[0];
+    return `<button class="tile" type="button" data-game="${i}" style="--c:${esc(g.color)}" aria-current="${i === cur}">
+      <div class="tthumb">${p ? `<img src="${esc(p)}" alt="" loading="lazy"${g.fit === 'contain' ? ' class="contain"' : ''}>` : thumbArt(i + 1, esc(g.color))}</div>
+      <b>${esc(g.title)}</b><small>${esc(g.category || g.type)}</small></button>`;
+  }).join('');
+  $('#empty').style.display = ids.length ? 'none' : 'block';
+  $('#chips').innerHTML = FILTERS.length > 1 ? FILTERS.map((f, i) => `<button class="chip" type="button" id="filter-${i}" aria-pressed="${f === filter}">${esc(f)}</button>`).join('') : '';
+};
+const select = i => {
+  cur = i; drawShow();
+  document.querySelectorAll('#strip .tile').forEach(t => t.setAttribute('aria-current', +t.dataset.game === cur));
+  const tile = document.querySelector(`#strip .tile[data-game="${cur}"]`), s = $('#strip');
+  if (tile && (tile.offsetLeft < s.scrollLeft || tile.offsetLeft + tile.offsetWidth > s.scrollLeft + s.clientWidth))
+    s.scrollTo({ left: tile.offsetLeft - s.offsetLeft - 4 });
+};
+$('#show').addEventListener('click', e => {
+  const a = e.target.closest('[data-go]'); if (a) return setShot(shot + +a.dataset.go);
+  const b = e.target.closest('[data-shot]'); if (b) setShot(+b.dataset.shot);
 });
-draw();
+$('#show').addEventListener('keydown', e => {
+  if (!e.target.closest('#stage')) return;
+  if (e.key === 'ArrowLeft') { setShot(shot - 1); e.preventDefault(); }
+  if (e.key === 'ArrowRight') { setShot(shot + 1); e.preventDefault(); }
+});
+let x0 = null;
+$('#show').addEventListener('pointerdown', e => { if (e.target.closest('#stage') && !e.target.closest('button')) x0 = e.clientX; });
+$('#show').addEventListener('pointerup', e => {
+  if (x0 === null) return; const dx = e.clientX - x0; x0 = null;
+  if (Math.abs(dx) > 40) setShot(shot + (dx < 0 ? 1 : -1));
+});
+$('#strip').addEventListener('click', e => {
+  const t = e.target.closest('.tile'); if (!t) return;
+  select(+t.dataset.game);
+  if ($('#show').getBoundingClientRect().top < 0) $('#show').scrollIntoView({ block: 'start' });
+});
+$('#stripPrev').addEventListener('click', () => $('#strip').scrollBy({ left: -$('#strip').clientWidth * .8 }));
+$('#stripNext').addEventListener('click', () => $('#strip').scrollBy({ left: $('#strip').clientWidth * .8 }));
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  filter = FILTERS[+b.id.split('-')[1]]; drawStrip();
+  const ids = inList(); if (ids.length && !ids.includes(cur)) select(ids[0]); else select(cur);
+});
+drawStrip(); select(inList()[0] ?? 0);
 
 // contact
 $('#contactLinks').innerHTML = `<span class="btn sun mail">${esc(C.email)}</span>` +
