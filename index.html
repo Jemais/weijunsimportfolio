@@ -245,28 +245,34 @@ nav ul a:hover,nav ul a:focus-visible{background:rgba(140,200,255,.1);color:var(
 .contact .mail{background:transparent;color:var(--ice);border:1px solid var(--ice)}
 footer{background:rgba(7,10,14,.95)}
 @media(prefers-reduced-motion:reduce){.bgv video{display:none}}
-/* ID card */
-.hero{background:linear-gradient(90deg,rgba(11,16,22,.45),rgba(11,16,22,.72) 55%,rgba(11,16,22,.6))}
-@media(min-width:861px){.hero .wrap{grid-template-columns:minmax(0,6fr) minmax(0,7fr)}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.idcard{justify-self:start}}
-.idcard{margin:0;width:100%;max-width:520px;justify-self:center;background:linear-gradient(160deg,#16212c,#0d141b);border:1px solid rgba(140,200,255,.55);border-radius:14px;overflow:hidden;box-shadow:0 0 0 4px rgba(140,200,255,.08),0 0 44px rgba(90,169,255,.25)}
-.idhead{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;background:var(--ice);color:#0b1016;font:700 15px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
-.idbody{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:18px;padding:18px 18px 14px;align-items:start}
-.idcard .photo{border-radius:6px;border:1px solid rgba(140,200,255,.45)}
+/* ID card: the whole intro sits on one sci-fi card */
+.hero{background:transparent}
+.hero .wrap{display:block}
+.idglow{filter:drop-shadow(0 0 28px rgba(90,169,255,.28))}
+.idcard{--cut:26px;background:rgba(140,200,255,.6);padding:1px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.idcard>*{background:linear-gradient(160deg,rgba(22,33,44,.97),rgba(12,18,25,.97))}
+.idhead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 22px 11px 40px;background:var(--ice)!important;color:#0b1016;font:700 15px Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;clip-path:polygon(var(--cut) 0,100% 0,100% 100%,0 100%,0 var(--cut))}
+.idhead .live{display:flex;align-items:center;gap:8px}
+.idhead .live i{width:9px;height:9px;border-radius:50%;background:#1f9d48;box-shadow:0 0 0 3px rgba(31,157,72,.25)}
+.idmain{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(20px,3vw,36px)}
+.idside{display:grid;gap:18px;align-content:start}
+.idcard .photo{border-radius:4px;border:1px solid rgba(140,200,255,.5);box-shadow:0 0 0 4px rgba(140,200,255,.07)}
 .idfields{margin:0;display:grid;gap:10px}
 .idfields div{border-bottom:1px solid #263544;padding-bottom:8px}
 .idfields div:last-child{border-bottom:0;padding-bottom:0}
-.idfields dt{color:var(--ok);font:600 13px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
-.idfields dd{margin:2px 0 0;color:#f2f7fb;font:600 18px/1.2 Barlow,sans-serif}
+.idfields dt{color:var(--ok);font:600 13px Rajdhani,sans-serif;letter-spacing:.07em;text-transform:uppercase}
+.idfields dd{margin:2px 0 0;color:#f2f7fb;font:600 18px/1.25 Barlow,sans-serif}
 .idfields div:first-child dd{font:700 24px/1.1 Rajdhani,sans-serif;color:#fff}
-.idfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 18px 14px;border-top:1px dashed #2c3d4d}
-.idfoot .code{flex:1;max-width:220px;height:22px;background:repeating-linear-gradient(90deg,#8ea2b3 0 2px,transparent 2px 4px,#8ea2b3 4px 5px,transparent 5px 8px,#8ea2b3 8px 11px,transparent 11px 13px);opacity:.7}
+.idtext{align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-left:1px solid #263544;padding-left:clamp(24px,4vw,56px)}
+.idtext h1{font-size:clamp(40px,5.2vw,72px)}
+.idtext .bio{margin-top:20px}
+.idfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 40px 16px 22px;border-top:1px dashed #2c3d4d}
+.idfoot .code{flex:1;max-width:260px;height:22px;background:repeating-linear-gradient(90deg,#8ea2b3 0 2px,transparent 2px 4px,#8ea2b3 4px 5px,transparent 5px 8px,#8ea2b3 8px 11px,transparent 11px 13px);opacity:.7}
 .idfoot .hp{display:flex;gap:4px}
 .idfoot .hp i{width:14px;height:14px;border-radius:1px;background:var(--ok)}
 .idfoot .hp i:last-child{background:#2a3947}
-@media(max-width:720px){.idcard{max-width:520px}}
-@media(max-width:420px){.idbody{gap:12px;padding:14px}.idfields dd{font-size:16px}.idfields div:first-child dd{font-size:20px}.idhead{font-size:13px}}
-
+@media(max-width:860px){.idmain{grid-template-columns:minmax(0,1fr)}.idside{grid-template-columns:minmax(0,38fr) minmax(0,62fr);align-items:start}.idtext{border-left:0;padding-left:0;border-top:1px solid #263544;padding-top:22px}}
+@media(max-width:420px){.idcard{--cut:18px}.idhead{padding-left:28px;font-size:13px}.idside{gap:12px}.idfields dd{font-size:16px}.idfields div:first-child dd{font-size:20px}.idfoot{padding-right:28px}}
 </style>
 </head>
 <body>
@@ -290,22 +296,26 @@ footer{background:rgba(7,10,14,.95)}
 <header class="hero band" id="about">
   <svg id="sky" aria-hidden="true"></svg>
   <div class="wrap">
-    <figure class="idcard float" aria-label="ID card">
-      <div class="idhead"><span>Identification card</span><span>Game design</span></div>
-      <div class="idbody">
-        <div class="photo" id="photo"></div>
-        <dl class="idfields" id="idfields"></dl>
-      </div>
-      <div class="idfoot" aria-hidden="true"><span class="code"></span><span class="hp"><i></i><i></i><i></i><i></i></span></div>
-    </figure>
-    <div>
-      <h1><span class="hi" data-k="greeting"></span><span data-k="headline"></span></h1>
-      <p class="bio" data-k="bio"></p>
-      <div class="cta">
-        <a class="btn sun" href="#games">See my games</a>
-        <a class="btn ghost" href="#contact">Get in touch</a>
-      </div>
-      <p class="sample" id="sampleNote" style="color:#c9d4ff"></p>
+    <div class="idglow">
+      <article class="idcard" aria-label="Profile">
+        <div class="idhead"><span>Designer profile</span><span class="live"><i></i>Online</span></div>
+        <div class="idmain">
+          <div class="idside">
+            <div class="photo" id="photo"></div>
+            <dl class="idfields" id="idfields"></dl>
+          </div>
+          <div class="idtext">
+            <h1><span class="hi" data-k="greeting"></span><span data-k="headline"></span></h1>
+            <p class="bio" data-k="bio"></p>
+            <div class="cta">
+              <a class="btn sun" href="#games">See my games</a>
+              <a class="btn ghost" href="#contact">Get in touch</a>
+            </div>
+            <p class="sample" id="sampleNote"></p>
+          </div>
+        </div>
+        <div class="idfoot" aria-hidden="true"><span class="code"></span><span class="hp"><i></i><i></i><i></i><i></i></span></div>
+      </article>
     </div>
   </div>
 </header>
