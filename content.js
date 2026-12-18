@@ -6,6 +6,11 @@ window.PORTFOLIO = {
   title: "Game Designer",             
   photo: "images/profilephoto.png",
   photoPosition: "58% 35%",          
+
+  // Looping background behind the whole site. Any short muted .mp4 works.
+  // Leave both "" for a plain dark background.
+  backgroundVideo: "videos/background-loop.mp4",
+  backgroundPoster: "images/background-poster.jpg",   // shown while it loads
   greeting: "Hi, I'm Wei Jun.",
   headline: "I turn dreams into reality with design",
   bio: "Trained at DigiPen Institute of Technology Singapore, I am a versatile game and UX designer who enjoys wearing multiple hats. While my core strengths lie in game design and project management, I am equally comfortable in various disciplines of art, programming, design and music. I thrive on bridging creativity and execution, turning ambitious ideas into achievable, polished experiences through thoughtful design and iteration.",
@@ -95,30 +100,26 @@ window.PORTFOLIO = {
 
 
   // ---------- GAMES & PROJECTS ----------
-  // images = screenshots shown in the big viewer, in order. The first one is
+  // images = screenshots (or .mp4 videos) shown in the big viewer, in order. The first one is
   // also the project's picture in the strip. Add as many as you like.
   // fit: "cover" fills the frame (may crop edges); "contain" shows the whole
   // picture on the project colour (good for phone mock-ups).
+  // badge = small label like "New" beside the title ("" or leave out for none).
   games: [
-    { title: "Halt the Horde", type: "Video games", category: "Mobile game", color: "#ff5d5d",
-      role: "Project Manager & Lead Game Designer", team: "Team of 2",
-      pitch: "A base-defense mobile game combining match-3 mechanics with strategic combat. Match pieces to launch projectiles, defend against waves of enemies, and progress through 10 increasingly challenging levels.",
-      tags: ["Mobile", "Match-3", "Tower Defense"],
-      contributions: [
-        "Managed production and project scheduling.",
-        "Designed gameplay mechanics, progression, and balancing.",
-        "Created 2D and 3D art assets.",
-        "Produced sound effects and edited promotional videos.",
-        "Developed gameplay supporting different player strategies.",
-      ],
+    { title: "Sundered Frames", badge: "New", type: "Video games", category: "", color: "#5aa9ff",
+      role: "", team: "",
+      pitch: "",
+      tags: [],
+      contributions: [],
       detail: "",
       images: [
-        "images/HaltTheHorde.png",
-        // add more screenshots here, e.g. "images/HaltTheHorde-2.png",
+        "videos/sundered-frames.mp4",
+        // add screenshots here, e.g. "images/SunderedFrames-1.png",
       ],
-      fit: "contain",
+      poster: "images/sundered-frames-poster.jpg",   // still frame shown before the video plays
+      fit: "cover",
       links: [
-        { label: "Watch trailer", url: "https://www.youtube.com/shorts/1cNqKZaaIT8" },
+        { label: "Play", url: "" },
         { label: "Project breakdown", url: "" },
       ]},
 
@@ -185,6 +186,28 @@ window.PORTFOLIO = {
         { label: "Project breakdown", url: "" },
       ]},
 
+    { title: "Halt the Horde", type: "Video games", category: "Mobile game", color: "#ff5d5d",
+      role: "Project Manager & Lead Game Designer", team: "Team of 2",
+      pitch: "A base-defense mobile game combining match-3 mechanics with strategic combat. Match pieces to launch projectiles, defend against waves of enemies, and progress through 10 increasingly challenging levels.",
+      tags: ["Mobile", "Match-3", "Tower Defense"],
+      contributions: [
+        "Managed production and project scheduling.",
+        "Designed gameplay mechanics, progression, and balancing.",
+        "Created 2D and 3D art assets.",
+        "Produced sound effects and edited promotional videos.",
+        "Developed gameplay supporting different player strategies.",
+      ],
+      detail: "",
+      images: [
+        "images/HaltTheHorde.png",
+        // add more screenshots here, e.g. "images/HaltTheHorde-2.png",
+      ],
+      fit: "contain",
+      links: [
+        { label: "Watch trailer", url: "https://www.youtube.com/shorts/1cNqKZaaIT8" },
+        { label: "Project breakdown", url: "" },
+      ]},
+
     { title: "Riskcuit", type: "Game jams", category: "Game jam", color: "#e0a100",
       role: "Game Jam Participant", team: "Team of 5",
       pitch: "A social deduction game where you play a seemingly innocent cookie baker secretly poisoning villagers. Balance risk and deception as you try to eliminate the village without being exposed.",
@@ -220,6 +243,21 @@ window.PORTFOLIO = {
       fit: "cover",
       links: [
         { label: "Download on itch.io", url: "https://lishie.itch.io/theanagame" },
+        { label: "Project breakdown", url: "" },
+      ]},
+
+    { title: "How to Talk to Girls", type: "Video games", category: "", color: "#b48cff",
+      role: "", team: "",
+      pitch: "",
+      tags: [],
+      contributions: [],
+      detail: "",
+      images: [
+        // add screenshots here, e.g. "images/HowToTalkToGirls-1.png",
+      ],
+      fit: "cover",
+      links: [
+        { label: "Play", url: "" },
         { label: "Project breakdown", url: "" },
       ]},
   ],

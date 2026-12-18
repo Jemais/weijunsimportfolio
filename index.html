@@ -6,7 +6,7 @@
 <title>Game Design Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1226);
@@ -22,10 +22,10 @@
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Rajdhani,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.4vw,48px)}
 h3{font-size:22px}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
@@ -36,7 +36,7 @@ h3{font-size:22px}
 /* nav */
 nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
-.logo{font:700 20px Fredoka,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo{font:700 20px Rajdhani,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
 .logo i{width:30px;height:30px;border-radius:9px;background:var(--coral);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px;box-shadow:3px 3px 0 var(--sun)}
 nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav ul a{display:block;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:700}
@@ -57,7 +57,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--soft)}
 .photo .ph{display:grid;justify-items:center;gap:6px;color:#7a4a3a;font-weight:800;font-size:14px}
 .photo .ph svg{width:46%;height:auto}
 .pcard .meta{display:flex;justify-content:space-between;align-items:end;gap:10px;padding:14px 6px 0}
-.pcard .meta b{font:700 22px Fredoka,sans-serif;display:block}
+.pcard .meta b{font:700 22px Rajdhani,sans-serif;display:block}
 .pcard .meta span{color:#5a5f7d;font-size:14px}
 .pcard .hp{display:flex;gap:4px}
 .pcard .hp i{width:14px;height:14px;border-radius:4px;background:var(--coral)}
@@ -68,7 +68,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--soft)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;margin:26px 0 0;padding:0;list-style:none}
 .stats li{background:var(--blue-deep);border-radius:16px;padding:12px 16px}
 .stats small{display:block;color:#b9c6ff;font-size:13px;font-weight:700}
-.stats strong{font:600 18px Fredoka,sans-serif}
+.stats strong{font:600 18px Rajdhani,sans-serif}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 
 /* toolkit */
@@ -84,7 +84,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--soft)}
 .slot{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 6px 10px;display:grid;justify-items:center;gap:8px;text-align:center;transition:transform .15s,border-color .15s}
 a.slot{color:inherit;text-decoration:none}
 .slot:hover{transform:translateY(-3px);border-color:var(--c)}
-.ico{width:56px;height:56px;border-radius:14px;background:var(--c);color:#fff;display:grid;place-items:center;font:700 18px Fredoka,sans-serif;box-shadow:inset 0 -4px 0 rgb(0 0 0/.18)}
+.ico{width:56px;height:56px;border-radius:14px;background:var(--c);color:#fff;display:grid;place-items:center;font:700 18px Rajdhani,sans-serif;box-shadow:inset 0 -4px 0 rgb(0 0 0/.18)}
 .ico img{width:100%;height:100%;object-fit:contain}
 .ico.pic{background:none;box-shadow:none;border-radius:12px;overflow:hidden;flex:none}
 .ico.pic.pad{background:#fff;padding:7px;border:1px solid #e3e6f3}
@@ -96,7 +96,7 @@ a.slot{color:inherit;text-decoration:none}
 .quest .badge{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--c);display:grid;place-items:center;color:#fff}
 .quest .badge svg{width:22px;height:22px}
 .quest .top{display:flex;justify-content:space-between;gap:6px 10px;flex-wrap:wrap;align-items:center}
-.quest b{font:600 18px/1.2 Fredoka,sans-serif}
+.quest b{font:600 18px/1.2 Rajdhani,sans-serif}
 .quest .tag{font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--ink);white-space:nowrap}
 .quest p{margin:2px 0 0;color:var(--mute);font-size:15px}
 
@@ -104,7 +104,7 @@ a.slot{color:inherit;text-decoration:none}
 .games{background:var(--soft);border-bottom:1px solid var(--line)}
 .ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{font:800 15px Nunito,sans-serif;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip{font:800 15px Barlow,sans-serif;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .show{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
 .stage{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:var(--c);box-shadow:8px 8px 0 color-mix(in srgb,var(--c) 40%,transparent);touch-action:pan-y;outline-offset:4px}
@@ -150,7 +150,7 @@ a.slot{color:inherit;text-decoration:none}
 .tthumb{aspect-ratio:16/10;background:var(--c);position:relative;overflow:hidden}
 .tthumb img,.tthumb svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tthumb img.contain{object-fit:contain;padding:6px}
-.tile b{display:block;padding:9px 12px 2px;font:600 17px/1.2 Fredoka,sans-serif}
+.tile b{display:block;padding:9px 12px 2px;font:600 17px/1.2 Rajdhani,sans-serif}
 .tile small{display:block;padding:0 12px 11px;color:var(--mute);font-size:13px;font-weight:700}
 .tile[aria-current=true]{border-color:var(--c);box-shadow:5px 5px 0 var(--c)}
 .empty{display:none;padding:40px;text-align:center;color:var(--mute)}
@@ -170,9 +170,85 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.float{animation:none!important}}
 .float{animation:bob 6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-10px)}}
+
+/* ===== Sci-fi theme (matches the Sundered Frames title screen) ===== */
+:root{color-scheme:dark;--bg:#0b1016;--ink:#dce9f4;--mute:#93a7b8;--soft:rgba(15,22,30,.8);--line:#2a3947;--card:rgba(19,28,38,.9);--blue:#5aa9ff;--blue-deep:rgba(140,200,255,.08);--sun:#8cc8ff;--coral:#5aa9ff;--mint:#7ddc8a;--ice:#8cc8ff;--ok:#7ddc8a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+body{background:var(--bg);font-size:17px}
+.bgv{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg) center/cover no-repeat}
+.bgv video{width:100%;height:100%;object-fit:cover;opacity:.6}
+.bgv::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(11,16,22,.25),rgba(11,16,22,.88) 78%),repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}
+h1,h2,h3{font-weight:700;letter-spacing:.01em}
+h2{text-transform:uppercase;color:var(--ice);text-shadow:0 0 22px rgba(90,169,255,.35)}
+.lede{color:var(--mute)}
+:focus-visible{outline:2px solid var(--ice)}
+nav{background:rgba(9,13,18,.82);border-bottom:1px solid var(--line)}
+.logo{font-size:22px}
+.logo i{background:transparent;border:1px solid var(--ice);color:var(--ice);border-radius:4px;box-shadow:0 0 12px rgba(90,169,255,.45)}
+nav ul a{border-radius:4px;font-weight:600;font-family:Rajdhani,sans-serif;font-size:17px;text-transform:uppercase;letter-spacing:.04em}
+nav ul a:hover,nav ul a:focus-visible{background:rgba(140,200,255,.1);color:var(--ice)}
+.btn{border-radius:0;font-family:Rajdhani,sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.04em;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn.sun{background:var(--ice);color:#0b1016;box-shadow:none}
+.btn.sun:hover{background:#b5dcff}
+.btn.ghost{border:1px solid var(--ice);color:var(--ice);background:rgba(140,200,255,.06)}
+.hero{background:transparent;color:var(--ink)}
+.hero>svg{display:none}
+.hero h1{text-shadow:0 0 28px rgba(90,169,255,.45)}
+.hero h1 .hi{color:var(--ice);opacity:1}
+.hero p.bio{color:#c4d4e2}
+.pcard{background:rgba(14,21,29,.88);color:var(--ink);border:1px solid rgba(140,200,255,.35);border-radius:6px;box-shadow:0 0 40px rgba(90,169,255,.18);transform:none}
+.photo{border-radius:3px;background:linear-gradient(160deg,#1b2a3a,#0e151d)}
+.photo .ph{color:var(--mute)}
+.pcard .meta span{color:var(--ok);font-family:Rajdhani,sans-serif;font-weight:600;letter-spacing:.03em}
+.pcard .hp i{border-radius:1px;background:var(--ok)}
+.pcard .hp i:last-child{background:#2a3947}
+.stats li{background:rgba(140,200,255,.07);border:1px solid var(--line);border-left:2px solid var(--ice);border-radius:2px}
+.stats small{color:var(--ok);font-family:Rajdhani,sans-serif;font-size:14px;font-weight:600;letter-spacing:.04em}
+.stats strong{color:var(--ink)}
+.band:not(.hero){background:rgba(11,16,22,.88)}
+.games{border-block:1px solid var(--line)}
+.panel,.info,.quest,.slot,.tile,.stats li{border-radius:4px}
+.panel{background:var(--soft)}
+.panel,.info,.pcard{position:relative}
+.panel::before,.info::before,.pcard::before{content:"";position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(var(--ice),var(--ice)) top left/16px 2px no-repeat,linear-gradient(var(--ice),var(--ice)) top left/2px 16px no-repeat,linear-gradient(var(--ice),var(--ice)) bottom right/16px 2px no-repeat,linear-gradient(var(--ice),var(--ice)) bottom right/2px 16px no-repeat}
+.panel h3 i{background:var(--ok);border-radius:1px}
+.group>p,.xgroup>p,.stripbar p{color:var(--ok);font-family:Rajdhani,sans-serif;font-weight:600;font-size:15px;letter-spacing:.05em;text-transform:uppercase}
+.slot:hover{border-color:var(--ice);box-shadow:0 0 16px rgba(90,169,255,.3)}
+.ico{border-radius:8px}
+.quest b{font-size:20px}
+.stage{border-radius:4px;box-shadow:0 0 0 1px rgba(140,200,255,.35),0 0 36px rgba(90,169,255,.2)}
+.slide video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.stage .kind{background:rgba(9,13,18,.85);color:var(--ice);border:1px solid rgba(140,200,255,.4);border-radius:2px;font-family:Rajdhani,sans-serif;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.stage .kind:empty{display:none}
+.stage .count{border-radius:2px}
+.arrow{background:rgba(9,13,18,.85);color:var(--ice);border:1px solid rgba(140,200,255,.5);box-shadow:none}
+.arrow:hover{background:var(--ice);color:#0b1016}
+.shot{border-radius:3px}
+.shot[aria-current=true]{border-color:var(--ice)}
+.shot .play{display:grid;place-items:center;width:100%;height:100%;background:#000 center/cover;color:#fff}
+.shot .play svg{width:22px;height:22px;filter:drop-shadow(0 0 4px #000)}
+.info{background:var(--card)}
+.info h3{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.links a{border-radius:0;background:var(--ice);color:#0b1016;font-family:Rajdhani,sans-serif;font-size:17px;text-transform:uppercase;letter-spacing:.04em;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.links a:hover{background:var(--ok);color:#0b1016}
+.tags span{background:rgba(125,220,138,.1);color:var(--ok);border:1px solid rgba(125,220,138,.25);border-radius:2px}
+.did b{color:var(--ice)}
+.snav{border-radius:2px;background:var(--card);color:var(--ice)}
+.snav:hover{border-color:var(--ice)}
+.tile{background:var(--card)}
+.tile[aria-current=true]{border-color:var(--ice);box-shadow:0 0 0 1px var(--ice),0 0 22px rgba(90,169,255,.35)}
+.tile b{display:flex;align-items:center;gap:8px;font-size:18px}
+.new{flex:none;background:var(--ok);color:#0b1016;font:700 12px/1 Barlow,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:2px}
+.info h3 .new{font-size:13px}
+.contact{background:rgba(9,13,18,.9)!important;color:var(--ink);border-top:1px solid var(--line)}
+.contact h2{color:var(--ice)}
+.contact .mail{background:transparent;color:var(--ice);border:1px solid var(--ice)}
+footer{background:rgba(7,10,14,.95)}
+@media(prefers-reduced-motion:reduce){.bgv video{display:none}}
 </style>
 </head>
 <body>
+<div class="bgv" id="bgv" aria-hidden="true"></div>
 
 <nav aria-label="Main">
   <div class="wrap">
@@ -279,6 +355,13 @@ if (!C) {
 // simple text fields
 document.querySelectorAll('[data-k]').forEach(el => { el.textContent = C[el.dataset.k] ?? ''; });
 document.title = `${C.name} · Game Design Portfolio`;
+// looping background video (set backgroundVideo in content.js; "" for none)
+if (C.backgroundVideo || C.backgroundPoster) {
+  const bg = $('#bgv');
+  if (C.backgroundPoster) bg.style.backgroundImage = `url("${encodeURI(C.backgroundPoster)}")`;
+  if (C.backgroundVideo && !matchMedia('(prefers-reduced-motion: reduce)').matches)
+    bg.innerHTML = `<video src="${esc(C.backgroundVideo)}" autoplay muted loop playsinline preload="auto"></video>`;
+}
 $('#cls').textContent = `Class: ${C.title}`;
 $('#sampleNote').textContent = C.sampleNote || '';
 $('#copy').textContent = `© ${new Date().getFullYear()} ${C.name}`;
@@ -353,7 +436,13 @@ const GAMES = C.games || [], FILTERS = C.filters || [];
 let filter = 'All', cur = 0, shot = 0;
 const ARR = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const shotsOf = g => { const a = (g.images || []).filter(Boolean); return a.length ? a : (g.image ? [g.image] : []); };
-const img = (src, g, n) => `<img src="${esc(src)}" alt="${esc(g.title)} screenshot ${n}"${g.fit === 'contain' ? ' class="contain"' : ''} draggable="false">`;
+const isVid = s => /\.(mp4|webm|mov)$/i.test(s);
+const img = (src, g, n) => isVid(src)
+  ? `<video src="${esc(src)}" controls playsinline preload="metadata"${g.poster ? ` poster="${esc(g.poster)}"` : ''}></video>`
+  : `<img src="${esc(src)}" alt="${esc(g.title)} screenshot ${n}"${g.fit === 'contain' ? ' class="contain"' : ''} draggable="false">`;
+const thumbOf = g => g.thumb || shotsOf(g).find(s => !isVid(s)) || g.poster || '';
+const badge = g => g.badge ? `<span class="new">${esc(g.badge)}</span>` : '';
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>';
 const inList = () => GAMES.map((g, i) => i).filter(i => filter === 'All' || GAMES[i].type === filter);
 const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} →</a>` : '';
 
@@ -368,19 +457,19 @@ const drawShow = () => {
   $('#show').innerHTML = `<div class="viewer">
     <div class="stage" id="stage" tabindex="0" aria-roledescription="carousel" aria-label="${esc(g.title)} screenshots">
       <div class="track" id="track">${slides}</div>
-      <span class="kind">${esc(g.category || g.type)}</span>
+      <span class="kind">${esc(g.category || g.type || '')}</span>
       ${n > 1 ? `<span class="count" id="count"></span>
       <button class="arrow prev" type="button" data-go="-1" aria-label="Previous screenshot">${ARR('M15 5l-7 7 7 7')}</button>
       <button class="arrow next" type="button" data-go="1" aria-label="Next screenshot">${ARR('M9 5l7 7-7 7')}</button>` : ''}
     </div>
-    ${n > 1 ? `<div class="shots">${pics.map((p, k) => `<button class="shot" type="button" data-shot="${k}" aria-label="Show screenshot ${k + 1}"><img src="${esc(p)}" alt="" loading="lazy" draggable="false"></button>`).join('')}</div>` : ''}
+    ${n > 1 ? `<div class="shots">${pics.map((p, k) => `<button class="shot" type="button" data-shot="${k}" aria-label="Show ${isVid(p) ? 'video' : 'screenshot'} ${k + 1}">${isVid(p) ? `<span class="play"${g.poster ? ` style="background-image:url('${encodeURI(g.poster)}')"` : ''}>${PLAY}</span>` : `<img src="${esc(p)}" alt="" loading="lazy" draggable="false">`}</button>`).join('')}</div>` : ''}
   </div>
   <div class="info">
-    <h3>${esc(g.title)}</h3>
+    <h3>${esc(g.title)}${badge(g)}</h3>
     ${g.role || g.team ? `<div class="role">${esc(g.role)}${g.role && g.team ? ' <em>· ' + esc(g.team) + '</em>' : g.team ? '<em>' + esc(g.team) + '</em>' : ''}</div>` : ''}
-    <p class="pitch">${esc(g.pitch)}</p>
+    ${g.pitch ? `<p class="pitch">${esc(g.pitch)}</p>` : ''}
     ${g.detail ? `<p class="detail">${esc(g.detail)}</p>` : ''}
-    <div class="tags">${(g.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
+    ${(g.tags || []).length ? `<div class="tags">${g.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
     ${did.length ? `<div class="did"><b>What I did</b><ul>${did.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : ''}
     ${links ? `<div class="links">${links}</div>` : ''}
   </div>`;
@@ -389,17 +478,17 @@ const drawShow = () => {
 const setShot = k => {
   const n = Math.max(shotsOf(GAMES[cur]).length, 1);
   shot = (k + n) % n;
-  const t = $('#track'); if (t) t.style.transform = `translateX(${-100 * shot}%)`;
+  const t = $('#track'); if (t) { t.style.transform = `translateX(${-100 * shot}%)`; t.querySelectorAll('video').forEach(v => v.pause()); }
   const c = $('#count'); if (c) c.textContent = `${shot + 1} / ${n}`;
   document.querySelectorAll('#show .shot').forEach((b, i) => b.setAttribute('aria-current', i === shot));
 };
 const drawStrip = () => {
   const ids = inList();
   $('#strip').innerHTML = ids.map(i => {
-    const g = GAMES[i], p = shotsOf(g)[0];
+    const g = GAMES[i], p = thumbOf(g);
     return `<button class="tile" type="button" data-game="${i}" style="--c:${esc(g.color)}" aria-current="${i === cur}">
       <div class="tthumb">${p ? `<img src="${esc(p)}" alt="" loading="lazy"${g.fit === 'contain' ? ' class="contain"' : ''}>` : thumbArt(i + 1, esc(g.color))}</div>
-      <b>${esc(g.title)}</b><small>${esc(g.category || g.type)}</small></button>`;
+      <b>${esc(g.title)}${badge(g)}</b><small>${esc(g.category || g.type || '')}</small></button>`;
   }).join('');
   $('#empty').style.display = ids.length ? 'none' : 'block';
   $('#chips').innerHTML = FILTERS.length > 1 ? FILTERS.map((f, i) => `<button class="chip" type="button" id="filter-${i}" aria-pressed="${f === filter}">${esc(f)}</button>`).join('') : '';
@@ -421,7 +510,7 @@ $('#show').addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') { setShot(shot + 1); e.preventDefault(); }
 });
 let x0 = null;
-$('#show').addEventListener('pointerdown', e => { if (e.target.closest('#stage') && !e.target.closest('button')) x0 = e.clientX; });
+$('#show').addEventListener('pointerdown', e => { if (e.target.closest('#stage') && !e.target.closest('button, video')) x0 = e.clientX; });
 $('#show').addEventListener('pointerup', e => {
   if (x0 === null) return; const dx = e.clientX - x0; x0 = null;
   if (Math.abs(dx) > 40) setShot(shot + (dx < 0 ? 1 : -1));
