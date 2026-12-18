@@ -245,6 +245,28 @@ nav ul a:hover,nav ul a:focus-visible{background:rgba(140,200,255,.1);color:var(
 .contact .mail{background:transparent;color:var(--ice);border:1px solid var(--ice)}
 footer{background:rgba(7,10,14,.95)}
 @media(prefers-reduced-motion:reduce){.bgv video{display:none}}
+/* ID card */
+.hero{background:linear-gradient(90deg,rgba(11,16,22,.45),rgba(11,16,22,.72) 55%,rgba(11,16,22,.6))}
+@media(min-width:861px){.hero .wrap{grid-template-columns:minmax(0,6fr) minmax(0,7fr)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.idcard{justify-self:start}}
+.idcard{margin:0;width:100%;max-width:520px;justify-self:center;background:linear-gradient(160deg,#16212c,#0d141b);border:1px solid rgba(140,200,255,.55);border-radius:14px;overflow:hidden;box-shadow:0 0 0 4px rgba(140,200,255,.08),0 0 44px rgba(90,169,255,.25)}
+.idhead{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;background:var(--ice);color:#0b1016;font:700 15px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.idbody{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:18px;padding:18px 18px 14px;align-items:start}
+.idcard .photo{border-radius:6px;border:1px solid rgba(140,200,255,.45)}
+.idfields{margin:0;display:grid;gap:10px}
+.idfields div{border-bottom:1px solid #263544;padding-bottom:8px}
+.idfields div:last-child{border-bottom:0;padding-bottom:0}
+.idfields dt{color:var(--ok);font:600 13px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.idfields dd{margin:2px 0 0;color:#f2f7fb;font:600 18px/1.2 Barlow,sans-serif}
+.idfields div:first-child dd{font:700 24px/1.1 Rajdhani,sans-serif;color:#fff}
+.idfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 18px 14px;border-top:1px dashed #2c3d4d}
+.idfoot .code{flex:1;max-width:220px;height:22px;background:repeating-linear-gradient(90deg,#8ea2b3 0 2px,transparent 2px 4px,#8ea2b3 4px 5px,transparent 5px 8px,#8ea2b3 8px 11px,transparent 11px 13px);opacity:.7}
+.idfoot .hp{display:flex;gap:4px}
+.idfoot .hp i{width:14px;height:14px;border-radius:1px;background:var(--ok)}
+.idfoot .hp i:last-child{background:#2a3947}
+@media(max-width:720px){.idcard{max-width:520px}}
+@media(max-width:420px){.idbody{gap:12px;padding:14px}.idfields dd{font-size:16px}.idfields div:first-child dd{font-size:20px}.idhead{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -268,17 +290,17 @@ footer{background:rgba(7,10,14,.95)}
 <header class="hero band" id="about">
   <svg id="sky" aria-hidden="true"></svg>
   <div class="wrap">
-    <figure class="pcard float" style="margin:0">
-      <div class="photo" id="photo"></div>
-      <figcaption class="meta">
-        <div><b data-k="name"></b><span id="cls"></span></div>
-        <div class="hp" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      </figcaption>
+    <figure class="idcard float" aria-label="ID card">
+      <div class="idhead"><span>Identification card</span><span>Game design</span></div>
+      <div class="idbody">
+        <div class="photo" id="photo"></div>
+        <dl class="idfields" id="idfields"></dl>
+      </div>
+      <div class="idfoot" aria-hidden="true"><span class="code"></span><span class="hp"><i></i><i></i><i></i><i></i></span></div>
     </figure>
     <div>
       <h1><span class="hi" data-k="greeting"></span><span data-k="headline"></span></h1>
       <p class="bio" data-k="bio"></p>
-      <ul class="stats" id="stats"></ul>
       <div class="cta">
         <a class="btn sun" href="#games">See my games</a>
         <a class="btn ghost" href="#contact">Get in touch</a>
@@ -362,7 +384,6 @@ if (C.backgroundVideo || C.backgroundPoster) {
   if (C.backgroundVideo && !matchMedia('(prefers-reduced-motion: reduce)').matches)
     bg.innerHTML = `<video src="${esc(C.backgroundVideo)}" autoplay muted loop playsinline preload="auto"></video>`;
 }
-$('#cls').textContent = `Class: ${C.title}`;
 $('#sampleNote').textContent = C.sampleNote || '';
 $('#copy').textContent = `© ${new Date().getFullYear()} ${C.name}`;
 
@@ -372,7 +393,8 @@ $('#photo').innerHTML = C.photo
   : `<div class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="36" r="20" fill="#fff" opacity=".85"/><path d="M14 96c4-22 18-34 36-34s32 12 36 34z" fill="#fff" opacity=".85"/></svg>Your photo here</div>`;
 
 // stats
-$('#stats').innerHTML = (C.stats || []).map(s => `<li><small>${esc(s.label)}</small><strong>${esc(s.value)}</strong></li>`).join('');
+$('#idfields').innerHTML = [{ label: 'Name', value: C.name }, { label: 'Class', value: C.title }, ...(C.stats || [])]
+  .filter(s => s.value).map(s => `<div><dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd></div>`).join('');
 
 // tools
 $('#tools').innerHTML = (C.tools || []).map(g => `<div class="group">${g.group ? `<p>${esc(g.group)}</p>` : ''}<div class="slots">${
